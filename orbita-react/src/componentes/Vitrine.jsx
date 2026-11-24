@@ -49,12 +49,12 @@ export default function Vitrine({
         <div className="abertura-visual">
           <div className="orbita-decorativa" />
           <span className="rotulo-visual">ESSENCIAIS ÓRBITA / 01</span>
-          <DesenhoProduto tipo="fone" cor="#dce0ce" grande />
+          <img src="/public/adidas-samba-rosa.png" alt="Adidas Samba OG rosa"/>
           <div className="destaque-produto">
             <div>
               <small>DESTAQUE DA COLEÇÃO</small>
-              <strong>Fone Aurora</strong>
-              <span>Som para acompanhar suas ideias.</span>
+              <strong>Adidas Samba OG rosa</strong>
+              <span>Estiloso para combinar com qualquer look.</span>
             </div>
             <button aria-label="Ver Fone Aurora" onClick={() => aoDetalhar(1)}>
               ↗

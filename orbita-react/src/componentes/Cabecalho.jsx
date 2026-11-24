@@ -2,13 +2,10 @@ import React from "react";
 export default function Cabecalho({ quantidade, aoAbrirCarrinho }) {
   return (
     <>
-      <div className="faixa">
-        LOJA ESCOLA <span>React + PHP + MySQL</span>
-        <a href="/material.html">Aprenda a construir ↗</a>
-      </div>
+      <div className="faixa">LOJA ESCOLA</div>
       <header className="cabecalho">
-        <a className="marca" href="/" aria-label="Órbita início">
-          <span className="simbolo">◉</span> órbita
+        <a className="marca" href="/" aria-label="Órbita início"> 
+          Renova
           <span className="marca-pequena">tecnologia para o seu espaço</span>
         </a>
         <nav aria-label="Navegação principal">

@@ -101,24 +101,16 @@ export default function Aplicacao() {
             <h2>
               Gostou da loja?
               <br />
-              Agora construa a sua.
+              Vem comprar com a gente!
             </h2>
           </div>
           <a className="botao principal" href="/material.html">
-            Abrir o passo a passo ↗
+            Voltar ao início ↗
           </a>
         </section>
       </main>
       <footer>
-        <a className="marca" href="/">
-          ◉ órbita
-        </a>
-        <p>
-          Loja escola • React, PHP OOP e MySQL
-          <br />
-          Produtos e valores fictícios para fins de aprendizagem.
-        </p>
-        <a href="/apresentacao.html">Apresentação do projeto ↗</a>
+        <p> Desenvolvimento com React, PHP OOP e MySQL </p>
       </footer>
       <div className="mensagem" role="status">
         {mensagem && (
