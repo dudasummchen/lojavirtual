@@ -2,7 +2,7 @@
 import React from "react";
 
 const imagens = {
-  tenis_rosa: "/adidas-samba-rosa.png",
+  tenis_bege: "/adidas-samba-bege.png",
   tenis_bordo: "/samba_bordo.png",
   tenis_classico: "/samba_classico.png",
   tenis_oncinha: "/samba_oncinha.png",
